@@ -1,49 +1,32 @@
-<img src="assets/banner.svg" width="100%" alt="Sergio Bazan, full stack software engineer, Lima, Peru">
+# Sergio Bazan
 
-I build web products for the financial, telecommunications and retail sectors. Right now I work on **biometric onboarding and digital signature** at ZyTrust.
+Full stack software engineer in Lima, Peru. I work at ZyTrust on biometric onboarding and digital signature for financial institutions, mostly in Java and Angular.
 
-<p>
-<a href="https://sergiobazan.netlify.app"><img alt="Website" src="https://img.shields.io/badge/Website-0891B2?style=for-the-badge"></a>
-<a href="https://www.linkedin.com/in/sergiobazan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-</p>
+Before that I worked on the online store of Claro Colombia, an ERP for Grupo Silvestre, and the Coolbox e-commerce site, where I cut the menu's load time by about 70%.
 
-## Building: Goshop
+[Website](https://sergiobazan.netlify.app) · [LinkedIn](https://www.linkedin.com/in/sergiobazan/)
 
-A multi-tenant platform for restaurants to manage tables, orders, products, staff and subscriptions.
+### Goshop
 
-<a href="https://github.com/sergiobazan27/goshop"><img src="assets/goshop.svg" width="100%" alt="Goshop architecture: an Angular app calls a Quarkus API backed by PostgreSQL, with Keycloak for sign-in and roles"></a>
-
-**[See the code](https://github.com/sergiobazan27/goshop)**
-
-## Toolbox
-
-<p>
-<img alt="Java" src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white">
-<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-<img alt="Quarkus" src="https://img.shields.io/badge/Quarkus-4695EB?style=for-the-badge&logo=quarkus&logoColor=white">
-<img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white">
-</p>
-
-<p>
-<img alt="Angular" src="https://img.shields.io/badge/Angular-C3002F?style=for-the-badge&logo=angular&logoColor=white">
-<img alt="React" src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white">
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white">
-</p>
-
-<p>
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-<img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white">
-<img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white">
-<img alt="Argo CD" src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white">
-</p>
-
-## Contributions, eaten daily
+[Goshop](https://github.com/sergiobazan27/goshop) is my side project: software for restaurants to run their tables, orders, products and staff. One of the problems it has to solve is two waiters changing the same order at the same time:
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sergiobazan27/sergiobazan27/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/sergiobazan27/sergiobazan27/output/snake-light.svg" width="100%" alt="Animated snake eating the squares of my GitHub contribution graph">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/order-conflict-dark.svg">
+  <img src="assets/order-conflict-light.svg" width="100%" alt="Two waiters edit the same order. The second save is based on an old revision, so it is rejected, and succeeds after a reload.">
+</picture>
+
+Every order carries a revision number, so a save based on old data is rejected instead of overwriting someone else's work. The logic is in [`OrderService.java`](https://github.com/sergiobazan27/goshop/blob/master/backend/src/main/java/restaurant/orders/application/OrderService.java).
+
+### What I work with
+
+| | |
+|---|---|
+| **Back end** | Java, Spring Boot, Quarkus, C#, .NET, Node.js |
+| **Front end** | TypeScript, Angular, React, Next.js |
+| **Data** | Oracle, SQL Server, PostgreSQL, MongoDB |
+| **Delivery** | Docker, Kubernetes, Jenkins, Argo CD |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sergiobazan27/sergiobazan27/output/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/sergiobazan27/sergiobazan27/output/contributions-light.svg" width="100%" alt="Animated snake moving through my GitHub contribution graph">
 </picture>
