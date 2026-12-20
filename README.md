@@ -19,12 +19,10 @@ Every order carries a revision number, so a save based on old data is rejected i
 
 ### What I work with
 
-| | |
-|---|---|
-| **Back end** | Java, Spring Boot, Quarkus, C#, .NET, Node.js |
-| **Front end** | TypeScript, Angular, React, Next.js |
-| **Data** | Oracle, SQL Server, PostgreSQL, MongoDB |
-| **Delivery** | Docker, Kubernetes, Jenkins, Argo CD |
+- **Back end:** Java, Spring Boot, Quarkus, C#, .NET, Node.js
+- **Front end:** TypeScript, Angular, React, Next.js
+- **Data:** Oracle, SQL Server, PostgreSQL, MongoDB
+- **Delivery:** Docker, Kubernetes, Jenkins, Argo CD
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sergiobazan27/sergiobazan27/output/contributions-dark.svg">
