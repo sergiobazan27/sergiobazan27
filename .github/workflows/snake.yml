@@ -1,0 +1,37 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Pinned to the commit behind v3
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#f472b6&color_dots=#161b2e,#155e75,#0891b2,#a78bfa,#a3e635
+            dist/snake-light.svg?color_snake=#db2777&color_dots=#e8ecf5,#a5f3fc,#22d3ee,#a78bfa,#65a30d
+      - name: Publish to the output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update contribution snake"
+          git -c credential.helper='!gh auth git-credential' push -qf "https://github.com/${GITHUB_REPOSITORY}.git" output
